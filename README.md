@@ -1,9 +1,11 @@
 # Par2MultiChecker Ultimate Edition
 A Powerful tool designed for verifying PAR2, SFV and MD5 files
 
-and also repair PAR2 files as well as extract files from ZIP and RAR archives
+with ability to repair PAR2 files, misnamed SFV and MD5 files,
 
-and Join Split-ted files all in one Easy-to-use interface.
+as well as extract files from ZIP and RAR archives,
+
+Join Split-ted files and more all in one Easy-to-use interface.
 
 
 # Homepage:
